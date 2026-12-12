@@ -44,7 +44,7 @@ Visitante
 | Marcação e lógica | HTML e JavaScript sem framework | Página única com calculadora e menu |
 | Estilo | Tailwind CSS (CDN) | Layout responsivo e tema da marca |
 | Ícones e fonte | Font Awesome 6.4 e Inter (Google Fonts) | Identidade visual |
-| Publicação | Hospedagem estática (a página do repositório aponta para `playsan.vercel.app`) | Entrega do site sem servidor |
+| Publicação | Hospedagem estática ([playsan.vercel.app](https://playsan.vercel.app)) | Entrega do site sem servidor |
 
 ## Decisões Técnicas e Trade-offs
 
@@ -71,5 +71,5 @@ O projeto não usa variáveis de ambiente. Os links de WhatsApp usam o número d
 - **Limitações conhecidas:**
   - O número de WhatsApp e o telefone do rodapé são valores de exemplo.
   - Os arquivos `robot.txt` (o nome padrão é `robots.txt`), `sitemap.xml` e `.htaccess` contêm linhas de texto fora da sintaxe de cada formato e só têm efeito em hospedagem Apache; na Vercel o `.htaccess` é ignorado. O `sitemap.xml` lista endereços de `playsan.com.br` que não correspondem às seções desta página única.
-  - As imagens `loja1.jpg` (cerca de 3,5 MB) e `loja2.jpg` (cerca de 9,8 MB) não estão otimizadas.
+  - As imagens `loja1.jpg` (cerca de 3,5 MB) e `loja2.jpg` (cerca de 9,8 MB) não estão otimizadas, e há um arquivo `logo.jpeg` solto na raiz além de `assets/logo.png` e `assets/ps.png`.
   - Não há testes automatizados.
